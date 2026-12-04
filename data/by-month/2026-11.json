@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T07:01:17.368Z",
+  "generatedAt": "2026-12-04T07:20:32.855Z",
   "month": "2026-11",
-  "count": 1028,
+  "count": 1029,
   "stories": [
     {
       "id": "s-xzCmgs_gkQsKnc",
@@ -280,6 +280,26 @@
       "headline_de": "Nürnberger Oper über Falcone und Borsellino",
       "summary_en": "Das Nürnberger Staatstheater präsentiert 'Cosa Nostra', eine Mafia-Oper über die Ermordung der Untersuchungsrichter Falcone und Borsellino. Das Stück wird als faszinierend beschrieben, die Musik allerdings als schwach kr",
       "summary_de": "Das Nürnberger Staatstheater präsentiert 'Cosa Nostra', eine Mafia-Oper über die Ermordung der Untersuchungsrichter Falcone und Borsellino. Das Stück wird als faszinierend beschrieben, die Musik allerdings als schwach kr",
+      "confidence": "medium",
+      "trending": false
+    },
+    {
+      "id": "s-tn7qM3YGxDAz1U",
+      "cat": "exhibition",
+      "accent": "#d4a574",
+      "image": null,
+      "source": "ArtAsiaPacific",
+      "url": "https://www.artasiapacific.com/shows/an-impervious-vitality-life-takes-place-at-taikang-art-museum/",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "time_en": "3d ago",
+      "time_de": "vor 3 Tagen",
+      "read": 3,
+      "kicker_en": "Taikang Art Museum",
+      "kicker_de": "Taikang Art Museum",
+      "headline_en": "\"Life Takes Place\" at Taikang Art Museum",
+      "headline_de": "\"Life Takes Place\" im Taikang Art Museum",
+      "summary_en": "The exhibition \"Life Takes Place\" is on view at Taikang Art Museum. The show poses questions about aging, care, meaning-making, and resilience in the face of despair.",
+      "summary_de": "Die Ausstellung \"Life Takes Place\" ist im Taikang Art Museum zu sehen. Die Schau stellt Fragen zu Alterung, Fürsorge, Bedeutungsfindung und Widerstandskraft angesichts von Verzweiflung.",
       "confidence": "medium",
       "trending": false
     },
