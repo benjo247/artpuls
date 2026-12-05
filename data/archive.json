@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-05T15:30:41.984Z",
-  "count": 8559,
+  "generatedAt": "2026-12-05T23:09:33.767Z",
+  "count": 8560,
   "stories": [
+    {
+      "id": "s-fYLg5hd-XJrOlw",
+      "cat": "market",
+      "accent": "#c8553d",
+      "image": null,
+      "source": "ARTnews",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
+      "publishedAt": "2026-12-05T21:12:57.000Z",
+      "time_en": "1h ago",
+      "time_de": "vor 1 Std",
+      "read": 3,
+      "kicker_en": "New York",
+      "kicker_de": "New York",
+      "headline_en": "Pioneer Works cancels annual book fair",
+      "headline_de": "Pioneer Works sagt jährliche Buchmesse ab",
+      "summary_en": "Pioneer Works has cancelled its annual Press Play book fair, which was scheduled for December 12–13. The cancellation follows mounting fallout involving Palantir.",
+      "summary_de": "Pioneer Works hat ihre jährliche Press Play Buchmesse abgesagt, die für den 12.–13. Dezember geplant war. Die Absage folgt wachsenden Konsequenzen im Zusammenhang mit Palantir.",
+      "confidence": "medium",
+      "trending": false
+    },
     {
       "id": "s-2bUxP0m76YbVC-",
       "cat": "market",
