@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-06T15:33:19.135Z",
+  "generatedAt": "2026-12-06T23:16:26.366Z",
   "month": "2026-12",
-  "count": 133,
+  "count": 134,
   "stories": [
+    {
+      "id": "s-55pB3Yha0K0JIE",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "Artnet News",
+      "url": "https://news.artnet.com/art-world/la-monte-young-dead-2846011",
+      "publishedAt": "2026-12-06T20:02:40.000Z",
+      "time_en": "3h ago",
+      "time_de": "vor 3 Std",
+      "read": 3,
+      "kicker_en": "Minimal music",
+      "kicker_de": "Minimalmusik",
+      "headline_en": "Composer La Monte Young Dies at 91",
+      "headline_de": "Komponist La Monte Young gestorben",
+      "summary_en": "La Monte Young, a cornerstone figure in minimal music and immersive art, has died at 91. With his wife Marian Zazeela, he developed the 'Dream House.'",
+      "summary_de": "La Monte Young, eine Schlüsselfigur der Minimalmusik und immersiven Kunst, ist im Alter von 91 Jahren gestorben. Mit seiner Frau Marian Zazeela entwickelte er das 'Dream House'.",
+      "confidence": "high",
+      "trending": false
+    },
     {
       "id": "s-S5Bq7pQ__e_OPA",
       "cat": "artists",
