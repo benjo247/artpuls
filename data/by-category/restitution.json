@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-06T23:16:26.358Z",
+  "generatedAt": "2026-12-07T19:04:46.049Z",
   "category": "restitution",
-  "count": 194,
+  "count": 195,
   "stories": [
+    {
+      "id": "s-UvRB9tsMAq4mFu",
+      "cat": "restitution",
+      "accent": "#9b8579",
+      "image": null,
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/12/07/german-state-returns-prehistoric-cave-artefacts-looted-from-greece-during-second-world-war",
+      "publishedAt": "2026-12-07T10:55:22.000Z",
+      "time_en": "8h ago",
+      "time_de": "vor 8 Std",
+      "read": 3,
+      "kicker_en": "Germany-Greece",
+      "kicker_de": "Deutschland-Griechenland",
+      "headline_en": "Germany returns prehistoric Greek artefacts looted in WWII",
+      "headline_de": "Deutschland gibt im WWII geraubte prähistorische griechische Artefakte zurück",
+      "summary_en": "Germany has returned prehistoric cave artefacts looted from Greece during the Second World War. The finds were discovered during an inventory of the State Museum of Prehistory in Halle and illuminate human life in Greece",
+      "summary_de": "Deutschland hat prähistorische Höhlenartefakte zurückgegeben, die während des Zweiten Weltkriegs aus Griechenland geplündert wurden. Die Funde wurden bei einer Bestandsaufnahme im Staatlichen Museum für Prähistorie in Ha",
+      "confidence": "high",
+      "trending": false
+    },
     {
       "id": "s-zJjlsY6NKHfaRe",
       "cat": "restitution",
