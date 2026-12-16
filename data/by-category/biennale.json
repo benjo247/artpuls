@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-16T17:03:55.576Z",
+  "generatedAt": "2026-12-16T23:25:32.485Z",
   "category": "biennale",
-  "count": 382,
+  "count": 383,
   "stories": [
+    {
+      "id": "s-2BhJIHlrqOlf2W",
+      "cat": "biennale",
+      "accent": "#a8b89f",
+      "image": null,
+      "source": "Ocula",
+      "url": "https://ocula.com/magazine/opinion/the-shape-of-water-what-made-2026-a-poisonous-year/",
+      "publishedAt": "2026-12-16T17:56:17.000Z",
+      "time_en": "5h ago",
+      "time_de": "vor 5 Std",
+      "read": 3,
+      "kicker_en": "Venice 2026",
+      "kicker_de": "Venedig 2026",
+      "headline_en": "Venice Biennale Marked by Controversial Toxin Works",
+      "headline_de": "Venedig-Biennale mit umstrittenen Toxin-Werken geprägt",
+      "summary_en": "The 2026 Venice Biennale featured divisive works including a woman swimming in urine, while other environmental toxins featured in the year's discourse. Poet and novelist Daisy Lafarge examines the toxins underlying the ",
+      "summary_de": "Die Venedig-Biennale 2026 zeigte umstrittene Werke, darunter eine Frau in einem Urinstank, während andere Umwelttoxine Kunstdiskurse prägten. Daisy Lafarge untersucht die Toxine der Kunstsaison.",
+      "confidence": "medium",
+      "trending": false
+    },
     {
       "id": "s-gnZhba6uuNhuzx",
       "cat": "biennale",
