@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-17T21:10:04.442Z",
+  "generatedAt": "2026-12-18T12:32:16.053Z",
   "category": "biennale",
-  "count": 383,
+  "count": 384,
   "stories": [
+    {
+      "id": "s-DrPHt1nvakWBHS",
+      "cat": "biennale",
+      "accent": "#a8b89f",
+      "image": null,
+      "source": "ArtReview",
+      "url": "https://artreview.com/news-2027-ljubljana-biennale-of-graphic-arts-announces-title-and-theme/",
+      "publishedAt": "2026-12-18T10:58:58.000Z",
+      "time_en": "1h ago",
+      "time_de": "vor 1 Std",
+      "read": 3,
+      "kicker_en": "Ljubljana",
+      "kicker_de": "Ljubljana",
+      "headline_en": "2027 Ljubljana Biennale of Graphic Arts Announced",
+      "headline_de": "2027 Ljubljana Biennale der Grafischen Künste angekündigt",
+      "summary_en": "The 2027 Ljubljana Biennale of Graphic Arts will be titled 'The Air Between Us Is in the Shape of a Bone'. The upcoming edition has announced its theme for the event.",
+      "summary_de": "Die 2027 Ljubljana Biennale der Grafischen Künste trägt den Titel 'The Air Between Us Is in the Shape of a Bone'. Die kommende Ausgabe hat ihr Thema bekannt gegeben.",
+      "confidence": "high",
+      "trending": false
+    },
     {
       "id": "s-2BhJIHlrqOlf2W",
       "cat": "biennale",
