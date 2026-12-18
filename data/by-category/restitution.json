@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:32:16.084Z",
+  "generatedAt": "2026-12-18T21:06:08.246Z",
   "category": "restitution",
   "count": 203,
   "stories": [
@@ -11,8 +11,8 @@
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
       "publishedAt": "2026-12-16T17:32:05.000Z",
-      "time_en": "yesterday",
-      "time_de": "gestern",
+      "time_en": "2d ago",
+      "time_de": "vor 2 Tagen",
       "read": 3,
       "kicker_en": "Istanbul Museum",
       "kicker_de": "Istanbul Museum",
@@ -71,8 +71,8 @@
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/11/parthenon-marbles-british-museum-charity-law-review",
       "publishedAt": "2026-12-11T17:01:25.000Z",
-      "time_en": "6d ago",
-      "time_de": "vor 6 Tagen",
+      "time_en": "Dec 11",
+      "time_de": "11. Dez.",
       "read": 3,
       "kicker_en": "Parthenon Marbles",
       "kicker_de": "Parthenon-Marmore",
