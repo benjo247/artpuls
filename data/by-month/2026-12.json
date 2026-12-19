@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-12-19T11:54:48.411Z",
+  "generatedAt": "2026-12-19T20:12:47.598Z",
   "month": "2026-12",
-  "count": 443,
+  "count": 445,
   "stories": [
+    {
+      "id": "s-vy8yKCXDFvgpTo",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "ARTnews",
+      "url": "https://www.artnews.com/art-in-america/columns/nicole-r-fleetwood-memoir-between-the-river-kevin-jerome-everson-1234811210/",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "time_en": "10h ago",
+      "time_de": "vor 10 Std",
+      "read": 3,
+      "kicker_en": "Curator profile",
+      "kicker_de": "Kurator-Profil",
+      "headline_en": "MacArthur Fellow Fleetwood highlights revelatory artwork",
+      "headline_de": "MacArthur-Fellow Fleetwood würdigt Künstler",
+      "summary_en": "Curator, author, and MacArthur Fellow Nicole R. Fleetwood identifies a single artwork that continues to astonish her. Her new memoir has recently been published.",
+      "summary_de": "Die Kuratorin, Autorin und MacArthur-Fellow Nicole R. Fleetwood nennt ein Kunstwerk, das sie weiterhin überrascht. Ihre neue Biografie ist soeben erschienen.",
+      "confidence": "medium",
+      "trending": false
+    },
+    {
+      "id": "s-QlKQi99Wchadlr",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "Wallpaper",
+      "url": "https://www.wallpaper.com/design-interiors/borre-akkersdijk-profile",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "time_en": "13h ago",
+      "time_de": "vor 13 Std",
+      "read": 3,
+      "kicker_en": "Dutch textile design",
+      "kicker_de": "Niederländisches Textildesign",
+      "headline_en": "Dutch designer Borre Akkersdijk on textile innovation",
+      "headline_de": "Niederländischer Designer über Textil-Innovation",
+      "summary_en": "Borre Akkersdijk, founder of Byborre and creative studio Patience, discusses challenging conventional approaches in textile design. His work aims to create industry-wide shifts through fabric innovation.",
+      "summary_de": "Borre Akkersdijk, Gründer von Byborre und des Kreativstudios Patience, erörtert die Herausforderung konventioneller Ansätze im Textildesign. Seine Arbeit zielt auf branchenweite Veränderungen durch Faserninnovation ab.",
+      "confidence": "high",
+      "trending": false
+    },
     {
       "id": "s-9QJQdaAsqDPVSd",
       "cat": "museum",
@@ -61,7 +101,7 @@
       "summary_en": "The Guggenheim Museum has laid off 36 employees in New York, representing 14% of its local staff. The cuts follow the opening of the $1bn Guggenheim Abu Dhabi.",
       "summary_de": "Das Guggenheim Museum hat 36 Mitarbeiter in New York entlassen, was 14 % der lokalen Belegschaft entspricht. Die Kürzungen folgen der Eröffnung des 1-Milliarden-Dollar-Guggenheim Abu Dhabi.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-Vekcw7HWP7tXfv",
@@ -101,7 +141,7 @@
       "summary_en": "The Guggenheim Museum has announced layoffs of nearly 14% of its New York staff one week after opening its Abu Dhabi location. No further details provided.",
       "summary_de": "Das Guggenheim Museum kündigte Entlassungen von knapp 14 % seines New York-Personals an, eine Woche nach der Eröffnung seines Abu-Dhabi-Standorts. Keine weiteren Details verfügbar.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-m-lG-mtQWjcICR",
@@ -141,7 +181,7 @@
       "summary_en": "The Guggenheim Museum has reduced its New York workforce by 14 percent amid financial challenges. The museum's new Abu Dhabi location is contributing to resource constraints.",
       "summary_de": "Das Guggenheim Museum hat seine New-York-Belegschaft um 14 Prozent reduziert und kämpft mit finanziellen Schwierigkeiten. Der neue Abu-Dhabi-Standort des Museums belastet die Ressourcen zusätzlich.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-T51gUNHRSjZHNA",
@@ -221,7 +261,7 @@
       "summary_en": "The Guggenheim Museum in New York has laid off 36 of its 250 employees following the opening of its Abu Dhabi location. The cuts represent 14 percent of the institution's workforce.",
       "summary_de": "Das Guggenheim Museum in New York hat 36 seiner 250 Mitarbeiter entlassen, kurz nach der Eröffnung seines Abu-Dhabi-Standorts. Die Reduktion entspricht 14 Prozent der Belegschaft.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-m49ap_jtUwnel4",
