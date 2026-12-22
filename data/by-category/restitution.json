@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T23:32:09.951Z",
+  "generatedAt": "2026-12-22T13:53:10.915Z",
   "category": "restitution",
-  "count": 204,
+  "count": 205,
   "stories": [
     {
       "id": "s-duPHP3cYjF1Uej",
@@ -11,8 +11,8 @@
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
       "publishedAt": "2026-12-21T13:08:40.000Z",
-      "time_en": "10h ago",
-      "time_de": "vor 10 Std",
+      "time_en": "yesterday",
+      "time_de": "gestern",
       "read": 3,
       "kicker_en": "France African heritage",
       "kicker_de": "Frankreich afrikanisches Erbe",
@@ -20,6 +20,26 @@
       "headline_de": "Frankreich verabschiedet Restitutionsgesetz",
       "summary_en": "President Macron has enacted legislation to return African heritage from French institutions, fulfilling a commitment made nine years earlier. The law is described as long-awaited.",
       "summary_de": "Präsident Macron hat Gesetze verabschiedet, um afrikanisches Erbe aus französischen Institutionen zurückzugeben und ein vor neun Jahren gegebenes Versprechen erfüllt. Das Gesetz wird als langerwartete Maßnahme beschriebe",
+      "confidence": "medium",
+      "trending": false
+    },
+    {
+      "id": "s-vofVzKeSMTRm8V",
+      "cat": "restitution",
+      "accent": "#9b8579",
+      "image": null,
+      "source": "Artnet News",
+      "url": "https://news.artnet.com/artnet-bulletin/rossetti-fitzwilliam-museum-2851708",
+      "publishedAt": "2026-12-21T12:23:30.000Z",
+      "time_en": "yesterday",
+      "time_de": "gestern",
+      "read": 3,
+      "kicker_en": "U.K., Christie's",
+      "kicker_de": "Großbritannien, Christie's",
+      "headline_en": "U.K. Museum's Rossetti 'Copy' Confirmed Authentic",
+      "headline_de": "Britisches Museum bestätigt Rossetti-Original",
+      "summary_en": "A U.K. museum re-identified a work previously thought to be a copy as an authentic Rossetti. The story also covers a Nazi-looted work reattribution and thousands of fake Picassos seized.",
+      "summary_de": "Ein britisches Museum identifizierte ein als Kopie vermutetes Werk als echtes Rossetti neu. Die Geschichte umfasst auch eine Neuzuschreibung eines NS-geraubten Werks und tausende beschlagnahmter Fälschungen.",
       "confidence": "medium",
       "trending": false
     },
