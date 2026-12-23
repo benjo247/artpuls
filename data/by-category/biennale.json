@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:37:01.157Z",
+  "generatedAt": "2026-12-23T21:54:49.641Z",
   "category": "biennale",
   "count": 385,
   "stories": [
@@ -11,8 +11,8 @@
       "source": "Artnet News",
       "url": "https://news.artnet.com/art-world/rubaiya-quadrennial-2842536",
       "publishedAt": "2026-12-21T18:20:04.000Z",
-      "time_en": "yesterday",
-      "time_de": "gestern",
+      "time_en": "2d ago",
+      "time_de": "vor 2 Tagen",
       "read": 3,
       "kicker_en": "Doha, Qatar",
       "kicker_de": "Doha, Katar",
@@ -51,8 +51,8 @@
       "source": "Ocula",
       "url": "https://ocula.com/magazine/opinion/the-shape-of-water-what-made-2026-a-poisonous-year/",
       "publishedAt": "2026-12-16T17:56:17.000Z",
-      "time_en": "6d ago",
-      "time_de": "vor 6 Tagen",
+      "time_en": "Dec 16",
+      "time_de": "16. Dez.",
       "read": 3,
       "kicker_en": "Venice 2026",
       "kicker_de": "Venedig 2026",
