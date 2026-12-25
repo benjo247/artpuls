@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-25T13:34:23.750Z",
+  "generatedAt": "2026-12-25T21:55:32.659Z",
   "month": "2026-12",
-  "count": 581,
+  "count": 582,
   "stories": [
+    {
+      "id": "s-xVKXKpIQ-brMEz",
+      "cat": "museum",
+      "accent": "#7a9e9f",
+      "image": null,
+      "source": "Artnet News",
+      "url": "https://news.artnet.com/art-world/musee-dorsay-paris-2804884",
+      "publishedAt": "2026-12-25T16:00:26.000Z",
+      "time_en": "5h ago",
+      "time_de": "vor 5 Std",
+      "read": 3,
+      "kicker_en": "Musée d'Orsay, Paris",
+      "kicker_de": "Musée d'Orsay, Paris",
+      "headline_en": "Musée d'Orsay's Beaux-Arts building has storied past",
+      "headline_de": "Musée d'Orsay: Beaux-Arts-Gebäude mit bewegter Geschichte",
+      "summary_en": "The Musée d'Orsay's Beaux-Arts building was commissioned by Napoleon and later used as a film set by Orson Welles. The institution's architecture carries a layered historical legacy.",
+      "summary_de": "Das Beaux-Arts-Gebäude des Musée d'Orsay wurde von Napoleon in Auftrag gegeben und später von Orson Welles als Filmkulisse genutzt. Die Institution trägt eine vielschichtige historische Last.",
+      "confidence": "medium",
+      "trending": false
+    },
     {
       "id": "s-4egKVqDoP3er7Z",
       "cat": "artists",
