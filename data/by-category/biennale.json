@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-27T21:24:35.681Z",
+  "generatedAt": "2026-12-28T16:23:53.894Z",
   "category": "biennale",
-  "count": 385,
+  "count": 386,
   "stories": [
+    {
+      "id": "s-6tff0mnXbIwgiC",
+      "cat": "biennale",
+      "accent": "#a8b89f",
+      "image": null,
+      "source": "Ocula",
+      "url": "https://ocula.com/magazine/opinion/liu-hsing-yu-bangkok-art-biennale-2026/",
+      "publishedAt": "2026-12-28T07:00:06.000Z",
+      "time_en": "9h ago",
+      "time_de": "vor 9 Std",
+      "read": 3,
+      "kicker_en": "Bangkok Art Biennale",
+      "kicker_de": "Bangkok Art Biennale",
+      "headline_en": "Liu Hsing‑Yu at Bangkok Art Biennale",
+      "headline_de": "Liu Hsing‑Yu auf der Bangkok Art Biennale",
+      "summary_en": "Liu Hsing‑Yu's installation at the Bangkok Art Biennale presents a couple against traditional religious conceptions of morality. The work explores binary-defying representation.",
+      "summary_de": "Liu Hsing‑Yus Installation auf der Bangkok Art Biennale stellt ein Paar traditionellen religiösen Vorstellungen von Moralität gegenüber. Das Werk erforscht binäre Darstellung.",
+      "confidence": "high",
+      "trending": false
+    },
     {
       "id": "s-SVvC9ugQWmSdFF",
       "cat": "biennale",
