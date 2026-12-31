@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:21:28.006Z",
+  "generatedAt": "2026-12-31T22:38:00.137Z",
   "category": "restitution",
   "count": 210,
   "stories": [
@@ -11,8 +11,8 @@
       "source": "ARTnews",
       "url": "https://www.artnews.com/art-news/news/russian-culture-campaign-art-looted-kherson-museum-1234811905/",
       "publishedAt": "2026-12-29T20:56:49.000Z",
-      "time_en": "yesterday",
-      "time_de": "gestern",
+      "time_en": "2d ago",
+      "time_de": "vor 2 Tagen",
       "read": 3,
       "kicker_en": "Kherson, Russia",
       "kicker_de": "Cherson, Russland",
@@ -31,8 +31,8 @@
       "source": "ARTnews",
       "url": "https://www.artnews.com/art-news/news/girolamo-romanino-painting-seized-florida-museum-nazi-loot-christies-old-master-1234811810/",
       "publishedAt": "2026-12-28T17:57:31.000Z",
-      "time_en": "2d ago",
-      "time_de": "vor 2 Tagen",
+      "time_en": "3d ago",
+      "time_de": "vor 3 Tagen",
       "read": 3,
       "kicker_en": "Nazi-looted art, Christie's",
       "kicker_de": "Raubkunst, Christie's",

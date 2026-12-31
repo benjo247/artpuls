@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:21:27.077Z",
+  "generatedAt": "2026-12-31T22:37:58.926Z",
   "category": "auction",
   "count": 428,
   "stories": [
@@ -11,8 +11,8 @@
       "source": "ARTnews",
       "url": "https://www.artnews.com/art-news/news/sothebys-breuer-building-90-million-loan-1234811895/",
       "publishedAt": "2026-12-29T19:33:59.000Z",
-      "time_en": "yesterday",
-      "time_de": "gestern",
+      "time_en": "2d ago",
+      "time_de": "vor 2 Tagen",
       "read": 3,
       "kicker_en": "New York",
       "kicker_de": "New York",
@@ -31,8 +31,8 @@
       "source": "ARTnews",
       "url": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/",
       "publishedAt": "2026-12-28T22:32:41.000Z",
-      "time_en": "2d ago",
-      "time_de": "vor 2 Tagen",
+      "time_en": "3d ago",
+      "time_de": "vor 3 Tagen",
       "read": 3,
       "kicker_en": "Hong Kong",
       "kicker_de": "Hongkong",
