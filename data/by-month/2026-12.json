@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T22:38:00.146Z",
+  "generatedAt": "2027-01-01T14:52:06.515Z",
   "month": "2026-12",
-  "count": 692,
+  "count": 693,
   "stories": [
     {
       "id": "s-0KkeD5xoxyrzqq",
@@ -101,7 +101,7 @@
       "summary_en": "Nnena Kalu, who won the 2025 Turner Prize for abstract drawings and cocoon-like sculptures bound with VHS tape, has received a damehood in the UK.",
       "summary_de": "Nnena Kalu, die den Turner-Preis 2025 für abstrakte Zeichnungen und kokonähnliche, mit VHS-Band gebundene Skulpturen gewann, wurde im UK zur Dame ernannt.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-7fsY8k9WCdrI_7",
@@ -120,6 +120,26 @@
       "headline_de": "Beatrice Galilee über Architekturplattformen",
       "summary_en": "Curator Beatrice Galilee discusses challenging conventional approaches to how architecture is exhibited and examined. The World Around platform is mentioned.",
       "summary_de": "Kuratorin Beatrice Galilee diskutiert Herausforderungen bei der Vermittlung von Architektur. The World Around wird erwähnt.",
+      "confidence": "medium",
+      "trending": false
+    },
+    {
+      "id": "s-pD1hPBUeSJfK8Z",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "ARTnews",
+      "url": "https://www.artnews.com/list/art-news/news/in-memoriam-2026-notable-artists-dealers-curators-collectors-1234812031/",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "time_en": "23h ago",
+      "time_de": "vor 23 Std",
+      "read": 3,
+      "kicker_en": "2026 obituaries",
+      "kicker_de": "2026 Nekrolog",
+      "headline_en": "Notable art world figures died in 2026",
+      "headline_de": "Kunstwelt-Persönlichkeiten starben 2026",
+      "summary_en": "ARTnews has compiled an in memoriam list of artists, dealers, curators, and collectors who died in 2026. The tribute spans established figures and emerging voices.",
+      "summary_de": "ARTnews hat eine Gedenkenliste von Künstlern, Händlern, Kuratoren und Sammlern zusammengestellt, die 2026 starben. Die Liste umfasst etablierte und aufstrebende Figuren.",
       "confidence": "medium",
       "trending": false
     },
@@ -241,7 +261,7 @@
       "summary_en": "Turner Prize winner Nnena Kalu has been recognised in the UK New Year Honours with a damehood. Fellow art figures Alice Kettle and Felicity Aylieff were also honoured.",
       "summary_de": "Turner-Prize-Gewinnerin Nnena Kalu wurde in den UK New Year Honours mit einem Damehood ausgezeichnet. Auch die Künstlerinnen Alice Kettle und Felicity Aylieff wurden geehrt.",
       "confidence": "high",
-      "trending": true
+      "trending": false
     },
     {
       "id": "s-7m7ppX7D4JJ_cg",
