@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:52:05.547Z",
-  "count": 9136,
+  "generatedAt": "2027-01-01T22:40:38.777Z",
+  "count": 9138,
   "stories": [
     {
       "id": "s-2Lf3K8bOKjETXO",
@@ -220,6 +220,26 @@
       "summary_en": "South Korean designer Eunchong Park draws inspiration from traditional window lattices to create sculptural metal objects. Her work balances everyday function with artistic expression.",
       "summary_de": "Die südkoreanische Designerin Eunchong Park lässt sich von traditionellen Fensterrastern inspirieren, um skulpturale Metallobjekte zu schaffen. Ihre Arbeiten vereinen Alltagsfunktion mit künstlerischem Ausdruck.",
       "confidence": "high",
+      "trending": false
+    },
+    {
+      "id": "s-scgkKMNqWubhq8",
+      "cat": "market",
+      "accent": "#c8553d",
+      "image": null,
+      "source": "Wallpaper",
+      "url": "https://www.wallpaper.com/architecture/new-cities-of-the-world",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "time_en": "17h ago",
+      "time_de": "vor 17 Std",
+      "read": 3,
+      "kicker_en": "Architecture, global",
+      "kicker_de": "Architektur, global",
+      "headline_en": "New cities in development worldwide",
+      "headline_de": "Neue Städte weltweit in Entwicklung",
+      "summary_en": "Wallpaper surveys exciting urban projects under development across the world, from Indonesia to Qatar and including Mars. Architects continue a centuries-long tradition of reimagining cities.",
+      "summary_de": "Wallpaper stellt spannende Stadtentwicklungsprojekte weltweit vor, von Indonesien bis Katar und einschließlich Mars. Architekten setzen eine jahrhundertealte Tradition fort, Städte neu zu denken.",
+      "confidence": "medium",
       "trending": false
     },
     {
@@ -479,6 +499,26 @@
       "headline_de": "Turner-Prize-Gewinnerin Nnena Kalu zur Dame ernannt",
       "summary_en": "Turner Prize winner Nnena Kalu has been recognised in the UK New Year Honours with a damehood. Fellow art figures Alice Kettle and Felicity Aylieff were also honoured.",
       "summary_de": "Turner-Prize-Gewinnerin Nnena Kalu wurde in den UK New Year Honours mit einem Damehood ausgezeichnet. Auch die Künstlerinnen Alice Kettle und Felicity Aylieff wurden geehrt.",
+      "confidence": "high",
+      "trending": false
+    },
+    {
+      "id": "s-0m0oqD7wczVSk8",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "Süddeutsche Kultur",
+      "url": "https://www.sueddeutsche.de/kultur/monika-ritter-tot-schauspielerin-film-theater-ddr-li.3603266",
+      "publishedAt": "2026-12-31T09:18:11.000Z",
+      "time_en": "yesterday",
+      "time_de": "gestern",
+      "read": 3,
+      "kicker_en": "Berlin",
+      "kicker_de": "Berlin",
+      "headline_en": "Actress Monika Ritter dies at 90",
+      "headline_de": "Schauspielerin Monika Ritter mit 90 gestorben",
+      "summary_en": "Monika Ritter, who performed for over 40 years at Berlin's Deutsches Theater and appeared in the film Boxhagener Platz, has died in Berlin at age 90. She was known for her role as the resolute grandmother Otti.",
+      "summary_de": "Monika Ritter, die über 40 Jahre am Deutschen Theater Berlin spielte und in dem Film Boxhagener Platz auftrat, ist in Berlin im Alter von 90 Jahren gestorben. Sie war bekannt für ihre Rolle der resoluten Oma Otti.",
       "confidence": "high",
       "trending": false
     },

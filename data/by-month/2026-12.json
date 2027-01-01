@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T14:52:06.515Z",
+  "generatedAt": "2027-01-01T22:40:40.142Z",
   "month": "2026-12",
-  "count": 693,
+  "count": 694,
   "stories": [
     {
       "id": "s-0KkeD5xoxyrzqq",
@@ -260,6 +260,26 @@
       "headline_de": "Turner-Prize-Gewinnerin Nnena Kalu zur Dame ernannt",
       "summary_en": "Turner Prize winner Nnena Kalu has been recognised in the UK New Year Honours with a damehood. Fellow art figures Alice Kettle and Felicity Aylieff were also honoured.",
       "summary_de": "Turner-Prize-Gewinnerin Nnena Kalu wurde in den UK New Year Honours mit einem Damehood ausgezeichnet. Auch die Künstlerinnen Alice Kettle und Felicity Aylieff wurden geehrt.",
+      "confidence": "high",
+      "trending": false
+    },
+    {
+      "id": "s-0m0oqD7wczVSk8",
+      "cat": "artists",
+      "accent": "#8b6f47",
+      "image": null,
+      "source": "Süddeutsche Kultur",
+      "url": "https://www.sueddeutsche.de/kultur/monika-ritter-tot-schauspielerin-film-theater-ddr-li.3603266",
+      "publishedAt": "2026-12-31T09:18:11.000Z",
+      "time_en": "yesterday",
+      "time_de": "gestern",
+      "read": 3,
+      "kicker_en": "Berlin",
+      "kicker_de": "Berlin",
+      "headline_en": "Actress Monika Ritter dies at 90",
+      "headline_de": "Schauspielerin Monika Ritter mit 90 gestorben",
+      "summary_en": "Monika Ritter, who performed for over 40 years at Berlin's Deutsches Theater and appeared in the film Boxhagener Platz, has died in Berlin at age 90. She was known for her role as the resolute grandmother Otti.",
+      "summary_de": "Monika Ritter, die über 40 Jahre am Deutschen Theater Berlin spielte und in dem Film Boxhagener Platz auftrat, ist in Berlin im Alter von 90 Jahren gestorben. Sie war bekannt für ihre Rolle der resoluten Oma Otti.",
       "confidence": "high",
       "trending": false
     },

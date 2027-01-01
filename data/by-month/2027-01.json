@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T14:52:06.515Z",
+  "generatedAt": "2027-01-01T22:40:40.141Z",
   "month": "2027-01",
-  "count": 11,
+  "count": 12,
   "stories": [
     {
       "id": "s-2Lf3K8bOKjETXO",
@@ -221,6 +221,26 @@
       "summary_en": "South Korean designer Eunchong Park draws inspiration from traditional window lattices to create sculptural metal objects. Her work balances everyday function with artistic expression.",
       "summary_de": "Die südkoreanische Designerin Eunchong Park lässt sich von traditionellen Fensterrastern inspirieren, um skulpturale Metallobjekte zu schaffen. Ihre Arbeiten vereinen Alltagsfunktion mit künstlerischem Ausdruck.",
       "confidence": "high",
+      "trending": false
+    },
+    {
+      "id": "s-scgkKMNqWubhq8",
+      "cat": "market",
+      "accent": "#c8553d",
+      "image": null,
+      "source": "Wallpaper",
+      "url": "https://www.wallpaper.com/architecture/new-cities-of-the-world",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "time_en": "17h ago",
+      "time_de": "vor 17 Std",
+      "read": 3,
+      "kicker_en": "Architecture, global",
+      "kicker_de": "Architektur, global",
+      "headline_en": "New cities in development worldwide",
+      "headline_de": "Neue Städte weltweit in Entwicklung",
+      "summary_en": "Wallpaper surveys exciting urban projects under development across the world, from Indonesia to Qatar and including Mars. Architects continue a centuries-long tradition of reimagining cities.",
+      "summary_de": "Wallpaper stellt spannende Stadtentwicklungsprojekte weltweit vor, von Indonesien bis Katar und einschließlich Mars. Architekten setzen eine jahrhundertealte Tradition fort, Städte neu zu denken.",
+      "confidence": "medium",
       "trending": false
     }
   ]

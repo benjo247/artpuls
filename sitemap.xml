@@ -72,6 +72,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://artpulse.app/s/s-scgkKMNqWubhq8</loc>
+    <lastmod>2027-01-01T05:00:00.000Z</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://artpulse.app/s/s-0KkeD5xoxyrzqq</loc>
     <lastmod>2026-12-31T20:19:52.000Z</lastmod>
     <changefreq>never</changefreq>
@@ -146,6 +152,12 @@
   <url>
     <loc>https://artpulse.app/s/s-6meKaBIMxTWhWw</loc>
     <lastmod>2026-12-31T09:33:00.000Z</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://artpulse.app/s/s-0m0oqD7wczVSk8</loc>
+    <lastmod>2026-12-31T09:18:11.000Z</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
@@ -29990,18 +30002,6 @@
   <url>
     <loc>https://artpulse.app/s/s-ISI59ul7mdLOQJ</loc>
     <lastmod>2026-08-11T10:40:15.000Z</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://artpulse.app/s/s-WB9eEP1PuO0n9v</loc>
-    <lastmod>2026-08-11T10:30:01.000Z</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://artpulse.app/s/s-WkKVSkyJnfR1GX</loc>
-    <lastmod>2026-08-11T09:56:11.000Z</lastmod>
     <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
